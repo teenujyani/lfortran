@@ -1,0 +1,13 @@
+{
+    "basename": "run-print_format_mismatch_01-f88a10b",
+    "cmd": "lfortran --no-color {infile}",
+    "infile": "tests/errors/print_format_mismatch_01.f90",
+    "infile_hash": "1acdd03eb675f23242595fc9e73779e784a3d29db657c9324919c903",
+    "outfile": null,
+    "outfile_hash": null,
+    "stdout": null,
+    "stdout_hash": null,
+    "stderr": "run-print_format_mismatch_01-f88a10b.stderr",
+    "stderr_hash": "e4e8a763670aa3d131f460d91e5e65e4bb52fb6ba1a21a8df28c69e6",
+    "returncode": 1
+}

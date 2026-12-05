@@ -1929,6 +1929,10 @@ filename = "errors/passing_array_01.f90"
 run = true
 
 [[test]]
+filename = "errors/print_format_mismatch_01.f90"
+run = true
+
+[[test]]
 filename = "../integration_tests/modules_01.f90"
 ast = true
 asr = true
